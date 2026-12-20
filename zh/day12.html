@@ -40,7 +40,7 @@ img.cover,img.product{width:100%;border-radius:10px;margin:14px 0}
 .hero{max-width:1206px;margin:0 auto}
 .hero img{width:100%;display:block}
 p.limit{font-size:13.5px;color:#526478;line-height:1.65}
-.source a,.related a{color:#0050A0;font-weight:600}
+.source a,.related a{color:#0050A0;font-weight:600;overflow-wrap:anywhere;word-break:break-word}
 .paper{border:1px solid #d3deec;border-radius:12px;overflow:hidden;margin:14px 0 18px;background:#fff}
 .paper .pk{margin:0;background:#0050A0;color:#fff;font-size:14px;letter-spacing:.04em;padding:9px 16px;font-weight:700}
 .paper .pm{padding:14px 16px 12px}
@@ -59,6 +59,9 @@ ul.related{margin:8px 0 18px;padding-left:1.2em}
 ul.related li{margin:6px 0;line-height:1.6}
 .who{margin:8px 0 16px;padding-left:1.2em}
 .who li{margin:4px 0}
+ul.clips{margin:8px 0 18px;padding-left:0;list-style:none}
+ul.clips li{margin:10px 0;line-height:1.65}
+ul.clips .dur{color:#5a6c80;font-size:14px}
 
 </style>
 <!-- seo:start -->
@@ -85,7 +88,7 @@ ul.related li{margin:6px 0;line-height:1.6}
 </head>
 <body>
 <div class="header"><a class="brand" href="https://www.syrebo.com/" rel="noopener noreferrer"><img src="../assets/logo_official.png" alt="司羿智能"></a><div><div class="col">Syrebo 临床研究专栏</div><div class="sub">循证 · 康复机器人手套临床研究解读</div></div><a class="official" href="https://www.syrebo.com/" rel="noopener noreferrer">官网</a></div>
-<div class="nav"><a href="../index.html">专栏首页</a><a href="day01.html">01</a><a href="day02.html">02</a><a href="day03.html">03</a><a href="day04.html">04</a><a href="day05.html">05</a><a href="day06.html">06</a><a href="day07.html">07</a><a href="day08.html">08</a><a href="day09.html">09</a><a href="day10.html">10</a><a href="day11.html">11</a><a href="day12.html">12</a><a href="sup01.html">补01</a><a href="sup02.html">补02</a><a href="sup03.html">补03</a><a href="sup04.html">补04</a><a href="sup05.html">补05</a><a href="sup06.html">补06</a><a href="sup07.html">补07</a><a href="sup08.html">补08</a><a href="join.html">合作</a></div>
+<div class="nav"><a href="../index.html">专栏首页</a><a href="day01.html">01</a><a href="day02.html">02</a><a href="day03.html">03</a><a href="day04.html">04</a><a href="day05.html">05</a><a href="day06.html">06</a><a href="day07.html">07</a><a href="day08.html">08</a><a href="day09.html">09</a><a href="day10.html">10</a><a href="day11.html">11</a><a href="day12.html">12</a><a href="sup01.html">补01</a><a href="sup02.html">补02</a><a href="sup03.html">补03</a><a href="sup04.html">补04</a><a href="sup05.html">补05</a><a href="sup06.html">补06</a><a href="sup07.html">补07</a><a href="sup08.html">补08</a><a href="principles.html">原理</a><a href="bci.html">脑机</a><a href="join.html">合作</a></div>
 <div class="wrap">
 <div class="issue">第 12 期</div>
 <h1>亚急性期上肢功能：SY-HR06 与镜像疗法的三组随机先导研究</h1>
@@ -94,7 +97,7 @@ ul.related li{margin:6px 0;line-height:1.6}
 <div class="cap">SYREBO品牌场景图（HR06E）｜非论文SY-HR06设备照片</div>
 <p>这项研究不是把“用手套”和“不用手套”放在一起比。武汉武昌医院的团队把镜像治疗、机器人手套、以及两者一起做，放进三个平行组。论文记录的设备是羿生 SY-HR06。完成分析的人里，联合组治疗后的上肢运动评分高于镜像组。联合组同时接受两种训练，这个差别不能写成手套单独带来的结果。干预只有 4 周，没有随访。</p>
 <h2>研究背景</h2>
-<p>上肢和手的练习，常常要在看着动作和自己动手之间来回切换。镜像治疗用健侧的影像来组织注意；气动手套把患手的开合重复做出来。两种做法可以分开用，也可以放在同一次训练里。分开用和一起用，不是同一件事。</p>
+<p>上肢和手的练习，常常要在看着动作和自己动手之间来回切换。镜像治疗用健侧的影像来组织注意；气动手套把患手的开合重复做出来。镜像提供视觉输入，手套提供患手开合的辅助。两种做法可以分开用，也可以放在同一次训练里。分开用和一起用，不是同一件事。</p>
 <p>如果只报告“加了设备以后分数变了”，读者会把联合方案的变化算到设备上。三组设计的作用，是把镜像、手套、联合三条路径同时摆出来。它仍然是先导研究，回答的是这条路径值不值得继续做更大的试验，不是已经证明长期结果。</p>
 <p>拿杯子、扣纽扣、握笔，靠的是手指分开活动，步行往往更早回来。亚急性期神经仍在变化，量表上的差别可能混有自发恢复。治疗师读先导研究时，先核对它比较的是哪几条训练路径、评估的人知不知道分组、观察停在第几周。这篇论文把镜像、手套和两者同做放在同一张设计里，就是为了避免把联合方案的分数算到其中一件事情上。</p>
 <h2>研究概述</h2>
@@ -120,6 +123,8 @@ ul.related li{margin:6px 0;line-height:1.6}
 <li><a href="day05.html">第 05 期 · 早期亚急性期软体手套的单盲随机试点</a></li>
 <li><a href="sup02.html">补充研究 02 · 两组都用了手套，组间差别来自多出来的干预</a></li>
 <li><a href="sup03.html">补充研究 03 · 在任务导向镜像之上比较有没有手套</a></li>
+<li><a href="principles.html">手部康复训练原理：软体手套、镜像、意图与任务</a></li>
+<li><a href="bci.html">脑机接口康复科普与临床实操系列</a></li>
 </ul>
 <aside class="cta" id="join-research"><h2>参与临床研究合作</h2><p>本专栏面向康复治疗师、康复门诊和医院康复科。可以讨论的是：按书面安排提供评估设备，以及协助把临床问题整理成研究方案要点。研究是否开展，以伦理审查和双方协议为准。</p><p>某一篇论文里的分数不是产品效果，本页也不比较其他品牌。</p><p><a class="btn" href="join.html">查看合作说明</a><a class="btn btn-line" href="https://www.syrebo.com/contact-us">官网联系页</a><a class="btn btn-line" href="mailto:info@syrebo.com">info@syrebo.com</a></p></aside>
 <div class="tip">温馨提示：康复效果因人而异，具体训练方案请在医生或治疗师指导下制定。</div>
