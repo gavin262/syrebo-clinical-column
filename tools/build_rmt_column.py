@@ -94,10 +94,12 @@ def nav_links(lang: str) -> str:
     if lang == "zh":
         sups = "".join(f'<a href="sup{n:02d}.html">补{n:02d}</a>' for n in range(1, 9))
         home = '<a href="../index.html">专栏首页</a>'
+        extra = '<a href="principles.html">原理</a><a href="bci.html">脑机</a>'
     else:
         sups = "".join(f'<a href="sup{n:02d}.html">S{n:02d}</a>' for n in range(1, 9))
         home = '<a href="../index.html">Column home</a>'
-    return f'<div class="nav">{home}{days}{sups}</div>'
+        extra = '<a href="principles.html">Principles</a><a href="bci.html">BCI</a>'
+    return f'<div class="nav">{home}{days}{sups}{extra}</div>'
 
 
 def doi_link(doi: str) -> str:
@@ -234,7 +236,7 @@ def poster_page(study: dict, lang: str) -> str:
         # /poster/ has image pages for 01–09 and these new pieces. Issues 10 and 11 have no image page.
         days = "".join(f'<a href="day{n:02d}.html">{n:02d}</a>' for n in list(range(1, 10)) + [12])
         sups = "".join(f'<a href="sup{n:02d}.html">补{n:02d}</a>' for n in range(1, 9))
-        nav = f'<div class="nav"><a href="../index.html">专栏首页</a>{days}{sups}</div>'
+        nav = f'<div class="nav"><a href="../index.html">专栏首页</a>{days}{sups}<a href="../zh/principles.html">原理</a><a href="../zh/bci.html">脑机</a></div>'
         src_lead, tip_label = "研究出处：", "研究边界："
         read = f'<a class="btn" href="../zh/{slug}.html">阅读中文全文</a><a class="btn" href="../en/{slug}.html">Read in English</a>'
         tip = "温馨提示：康复效果因人而异，具体训练方案请在医生或治疗师指导下制定。"

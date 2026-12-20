@@ -71,7 +71,7 @@ img.cover,img.product{width:100%;border-radius:10px;margin:14px 0}
 .hero{max-width:1206px;margin:0 auto}
 .hero img{width:100%;display:block}
 p.limit{font-size:13.5px;color:#526478;line-height:1.65}
-.source a,.related a{color:#0050A0;font-weight:600}
+.source a,.related a{color:#0050A0;font-weight:600;overflow-wrap:anywhere;word-break:break-word}
 .paper{border:1px solid #d3deec;border-radius:12px;overflow:hidden;margin:14px 0 18px;background:#fff}
 .paper .pk{margin:0;background:#0050A0;color:#fff;font-size:14px;letter-spacing:.04em;padding:9px 16px;font-weight:700}
 .paper .pm{padding:14px 16px 12px}
@@ -90,6 +90,9 @@ ul.related{margin:8px 0 18px;padding-left:1.2em}
 ul.related li{margin:6px 0;line-height:1.6}
 .who{margin:8px 0 16px;padding-left:1.2em}
 .who li{margin:4px 0}
+ul.clips{margin:8px 0 18px;padding-left:0;list-style:none}
+ul.clips li{margin:10px 0;line-height:1.65}
+ul.clips .dur{color:#5a6c80;font-size:14px}
 """
 
 # Short, compliant invitation. Who / what is offered / what is not promised.
@@ -396,9 +399,9 @@ def h1_text(path: Path) -> str:
 
 
 INDEX_BLURB = {
-    "root": "Syrebo 临床研究专栏入口：12 期与 8 篇补充研究，可进入中文、英文和其他语言版本。",
-    "zh": "中文临床研究专栏目录，收录 12 期与 8 篇补充研究，并链到文章页和图片版海报。",
-    "en": "English index of the Syrebo Clinical Research Column: 12 issues and 8 supplementary studies, with links to articles and posters.",
+    "root": "Syrebo 临床研究专栏入口：12 期、8 篇补充研究，以及产品原理与脑机接口科普，可进入中文、英文和其他语言版本。",
+    "zh": "中文临床研究专栏目录，收录 12 期、8 篇补充研究，以及产品原理与脑机接口科普。",
+    "en": "English index of the Syrebo Clinical Research Column: 12 issues, 8 supplementary studies, and education pages on product principles and brain-computer interfaces.",
     "fr": "Sommaire français de la colonne de recherche clinique Syrebo, avec les 11 premiers numéros et un lien vers les lectures 12 et suppléments en anglais.",
     "es": "Índice en español de la columna de investigación clínica Syrebo, con los 11 primeros números y un enlace a la lectura 12 y los suplementos en inglés.",
     "pt": "Índice em português da coluna de pesquisa clínica Syrebo, com os 11 primeiros números e uma ligação à leitura 12 e aos suplementos em inglês.",

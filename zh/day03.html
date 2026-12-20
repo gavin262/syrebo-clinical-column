@@ -40,7 +40,7 @@ img.cover,img.product{width:100%;border-radius:10px;margin:14px 0}
 .hero{max-width:1206px;margin:0 auto}
 .hero img{width:100%;display:block}
 p.limit{font-size:13.5px;color:#526478;line-height:1.65}
-.source a,.related a{color:#0050A0;font-weight:600}
+.source a,.related a{color:#0050A0;font-weight:600;overflow-wrap:anywhere;word-break:break-word}
 .paper{border:1px solid #d3deec;border-radius:12px;overflow:hidden;margin:14px 0 18px;background:#fff}
 .paper .pk{margin:0;background:#0050A0;color:#fff;font-size:14px;letter-spacing:.04em;padding:9px 16px;font-weight:700}
 .paper .pm{padding:14px 16px 12px}
@@ -59,6 +59,9 @@ ul.related{margin:8px 0 18px;padding-left:1.2em}
 ul.related li{margin:6px 0;line-height:1.6}
 .who{margin:8px 0 16px;padding-left:1.2em}
 .who li{margin:4px 0}
+ul.clips{margin:8px 0 18px;padding-left:0;list-style:none}
+ul.clips li{margin:10px 0;line-height:1.65}
+ul.clips .dur{color:#5a6c80;font-size:14px}
 
 </style>
 <!-- seo:start -->
@@ -99,7 +102,7 @@ ul.related li{margin:6px 0;line-height:1.6}
 </head>
 <body>
 <div class="header"><a class="brand" href="https://www.syrebo.com/" rel="noopener noreferrer"><img src="../assets/logo_official.png" alt="司羿智能"></a><div><div class="col">Syrebo 临床研究专栏</div><div class="sub">循证 · 康复机器人手套临床研究解读</div></div><a class="official" href="https://www.syrebo.com/" rel="noopener noreferrer">官网</a></div>
-<div class="nav"><a href="../index.html">专栏首页</a><a href="day01.html">01</a><a href="day02.html">02</a><a href="day03.html">03</a><a href="day04.html">04</a><a href="day05.html">05</a><a href="day06.html">06</a><a href="day07.html">07</a><a href="day08.html">08</a><a href="day09.html">09</a><a href="day10.html">10</a><a href="day11.html">11</a><a href="day12.html">12</a><a href="sup01.html">补01</a><a href="sup02.html">补02</a><a href="sup03.html">补03</a><a href="sup04.html">补04</a><a href="sup05.html">补05</a><a href="sup06.html">补06</a><a href="sup07.html">补07</a><a href="sup08.html">补08</a><a href="join.html">合作</a></div>
+<div class="nav"><a href="../index.html">专栏首页</a><a href="day01.html">01</a><a href="day02.html">02</a><a href="day03.html">03</a><a href="day04.html">04</a><a href="day05.html">05</a><a href="day06.html">06</a><a href="day07.html">07</a><a href="day08.html">08</a><a href="day09.html">09</a><a href="day10.html">10</a><a href="day11.html">11</a><a href="day12.html">12</a><a href="sup01.html">补01</a><a href="sup02.html">补02</a><a href="sup03.html">补03</a><a href="sup04.html">补04</a><a href="sup05.html">补05</a><a href="sup06.html">补06</a><a href="sup07.html">补07</a><a href="sup08.html">补08</a><a href="principles.html">原理</a><a href="bci.html">脑机</a><a href="join.html">合作</a></div>
 <div class="wrap">
 <div class="issue">第 03 期</div>
 <h1>亚急性期单侧忽略：机器人镜像训练的随机对照研究</h1>
@@ -110,7 +113,7 @@ ul.related li{margin:6px 0;line-height:1.6}
 <p>有些亚急性期患者不只有手的无力，还会忽略身体一侧的空间，情绪也一起受影响。机器人镜像训练的做法，是让健手的动作去带动患手，在重复里同时给视觉和运动反馈。2025 年《NeuroRehabilitation》发表的一项随机对照，比较了同一款软体手套上的两种用法：镜像功能，和设备预设的被动运动。论文报告，镜像训练在单侧忽略和抑郁相关结局上更占优势。样本只有 24 例。</p>
 <h2>研究背景</h2>
 <p>单侧忽略会让康复评分变难解释：患者不是单纯“手抬不起来”，而是对一侧空间的注意不够。传统镜子可以制造患手在动的错觉，但患手本身往往没有同步的运动。机器人镜像是把健侧动作映射到患侧手套上，让“看到”和“做到”发生在同一次重复里。</p>
-<p>如果两组用的不是同一类设备，组间差异就可能来自设备而不是用法。这项研究让两组都使用 SY-HRE12，只改变驱动方式，问的是“怎么练”，不是“有没有一台新机器”。</p>
+<p>如果两组用的不是同一类设备，组间差异就可能来自设备而不是用法。这项研究让两组都使用 SY-HRE12，只改变驱动方式，问的是“怎么练”，不是“有没有一台新机器”。镜像模式把健侧动作映射到患侧手套；预设被动模式按设备程序带动手指，不要求患侧先给出可被识别的运动意图。</p>
 <h2>研究概述</h2>
 <p>论文中的设备为 SYREBO SY-HRE12 软体康复手套。专栏配图为 E12 系列的控制器、动力手套与镜像手套，用于说明系统组成；本研究对应的是 SY-HRE12。</p>
 <p class="scan"><span class="tag">研究设计</span></p>
@@ -125,6 +128,11 @@ ul.related li{margin:6px 0;line-height:1.6}
 <h2>文章来源</h2>
 <p class="limit"><span class="tag">研究边界</span> 小样本（每组 12 例）。对照组是设备预设的被动运动，不是普通镜像盒。结局差异是该研究的报告。</p>
 <div class="source">研究出处：Woo JJ, Kwon JS. Effects of Robotic Mirroring Training and Mirror Therapy with Robot on Unilateral Neglect, Depression, and Activities of Daily Living Among Patients with Subacute Stroke. NeuroRehabilitation, 2025. DOI: <a href="https://doi.org/10.1177/10538135251382902" rel="noopener noreferrer">10.1177/10538135251382902</a>（PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/41092018/" rel="noopener noreferrer">41092018</a>）。</div>
+<h2>相关阅读</h2>
+<ul class="related">
+<li><a href="principles.html">手部康复训练原理：软体手套、镜像、意图与任务</a></li>
+<li><a href="bci.html">脑机接口康复科普与临床实操系列</a></li>
+</ul>
 <aside class="cta" id="join-research"><h2>参与临床研究合作</h2><p>本专栏面向康复治疗师、康复门诊和医院康复科。可以讨论的是：按书面安排提供评估设备，以及协助把临床问题整理成研究方案要点。研究是否开展，以伦理审查和双方协议为准。</p><p>某一篇论文里的分数不是产品效果，本页也不比较其他品牌。</p><p><a class="btn" href="join.html">查看合作说明</a><a class="btn btn-line" href="https://www.syrebo.com/contact-us">官网联系页</a><a class="btn btn-line" href="mailto:info@syrebo.com">info@syrebo.com</a></p></aside>
 <div class="tip">温馨提示：康复效果因人而异，具体训练方案请在医生或治疗师指导下制定。</div>
 <div class="footer"><a href="https://www.syrebo.com/">syrebo.com</a> · Syrebo 临床研究专栏<br>本文内容基于已发表研究整理，仅供康复科普参考，不构成医疗建议。<p class="footlinks"><a href="https://cn.syrebo.com/contact-us">官网联系页</a> · <a href="mailto:info@syrebo.com">info@syrebo.com</a> · <a href="join.html">参与临床研究合作</a></p></div>
